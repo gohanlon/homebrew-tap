@@ -1,7 +1,7 @@
 # Based on https://github.com/eternal-dissident/homebrew-tap
 cask "offline-logi-options+" do
-  version "2.9.994631"
-  sha256 "9365cded29f058c12ac97c78dc2bdaec50860cac93fc4e5fe2e10e98a0691fe4"
+  version "3.0.1033036"
+  sha256 "d2dd396c05aaa7d100ceb7ca5a1c77fab4a869572a8b4b05c4bdc03f048be563"
 
   url "https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer_offline.zip"
   name "Offline Logi Options+"
